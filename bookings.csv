@@ -1,0 +1,9 @@
+city,month,model,bookings,revenue_eur
+Utrecht,2026-10,Heron,120,9120
+Utrecht,2026-10,Plover,95,5510
+Utrecht,2026-11,Heron,84,6384
+Utrecht,2026-11,Plover,71,4118
+Delft,2026-10,Heron,64,4864
+Delft,2026-10,Plover,88,5104
+Delft,2026-11,Heron,49,3724
+Delft,2026-11,Plover,62,3596
